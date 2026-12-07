@@ -51,7 +51,7 @@ const ProjectsPage = () => {
       title: "Secret Santa",
       desc: "Play secret santa with a group of friends.",
       icon: <Bot size={20}/>,
-      link: "#",
+      link: "https://secretsanta.xenomorphdev.qzz.io/",
       image: secretSantaImage,
       logo: secretSantaLogo
     },
