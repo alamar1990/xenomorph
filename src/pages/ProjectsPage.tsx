@@ -10,6 +10,8 @@ import onlineBookingLogo from '../assets/logo_onlinebooking.svg';
 import onlineBookingImage from '../assets/onlinebooking_screenshot.png';
 import marketTrackerLogo from '../assets/logo_marketrack.png';
 import marketTrackerImage from '../assets/marketrack_screenshot.png';
+import secretSantaLogo from '../assets/gift-icon.svg';
+import secretSantaImage from '../assets/secretSantaScreenshot.png';
 
 
 const ProjectsPage = () => {
@@ -46,11 +48,12 @@ const ProjectsPage = () => {
       logo: marketTrackerLogo
     },
     {
-      title: "ROBOT INTERFACE",
-      desc: "Robot automation interface and bot controls.",
+      title: "Secret Santa",
+      desc: "Play secret santa with a group of friends.",
       icon: <Bot size={20}/>,
       link: "#",
-      image: "https://placehold.co/600x400/110a1f/a78bfa?text=Robot+UI"
+      image: secretSantaImage,
+      logo: secretSantaLogo
     },
     {
       title: "RETRO GAME II",

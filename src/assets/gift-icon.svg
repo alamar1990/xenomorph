@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gift">
+    <!-- Original artwork for this project (replaces a third-party "All Rights Reserved" icon). -->
+    <path d="M32 21C27 9 13 8 14 16c.6 4 9 5 18 5Z" fill="#08175B"/>
+    <path d="M32 21c5-12 19-13 18-5-.6 4-9 5-18 5Z" fill="#08175B"/>
+    <rect x="11" y="32" width="42" height="26" rx="3" fill="#FF7F29"/>
+    <rect x="11" y="32" width="42" height="4" fill="#E5661A"/>
+    <rect x="7" y="21" width="50" height="12" rx="3" fill="#FF7F29"/>
+    <rect x="28" y="21" width="8" height="37" fill="#ED2F2F"/>
+    <circle cx="32" cy="21" r="4.5" fill="#08175B"/>
+</svg>
