@@ -1,4 +1,4 @@
-import {useState, useEffect} from 'react';
+import {useState, useEffect, lazy, Suspense} from 'react';
 import {HashRouter, Routes, Route} from 'react-router-dom';
 import Layout from "./Layout.tsx";
 import StatItem from "./components/StatItem.tsx";
@@ -6,6 +6,8 @@ import ProjectsPage from "./pages/ProjectsPage.tsx";
 import AboutPage from "./pages/AboutPage.tsx";
 import ContactPage from "./pages/ContactPage.tsx";
 import ParachuteGame from "./components/ParachuteGame.tsx"; // Import the game
+
+const XenoTyping = lazy(() => import("./components/XenoTyping.tsx"));
 
 interface CodeSnippet {
   text: string;
@@ -102,10 +104,9 @@ const Home = () => {
 
                   <div
                     className="relative z-10 w-full h-full flex flex-col items-center justify-center transform hover:scale-105 transition-transform duration-500">
-                    <div
-                      className="text-7xl sm:text-8xl md:text-9xl mb-2 sm:mb-3 md:mb-4 drop-shadow-[0_0_25px_rgba(74,222,128,0.5)]">
-                      👨‍🚀
-                    </div>
+                    <Suspense fallback={null}>
+                      <XenoTyping/>
+                    </Suspense>
 
                     {snippets.map((snippet, idx) => (
                       <div
